@@ -239,5 +239,3 @@ All JSON bodies use `application/json`. Backend Pydantic models accept both `cam
 - **`backend/.env.example`** — FastAPI backend environment template.
 
 ---
-
-*Prepared for submission to **Zetheta**.*
