@@ -1,14 +1,19 @@
 # Node / Frontend
 node_modules/
+dist/
 frontend/dist/
 frontend/.vite/
 frontend/node_modules/.tmp/
 
 # Python / Backend
+venv/
+.venv/
 backend/.venv/
+__pycache__/
 backend/__pycache__/
 backend/**/__pycache__/
 *.pyc
+*.db
 backend/*.db
 backend/*.db-wal
 backend/*.db-shm
@@ -22,6 +27,8 @@ backend/data/*.db-shm
 .env.*.local
 
 # Playwright / E2E
+test-results/
+playwright-report/
 e2e/test-results/
 e2e/playwright-report/
 e2e/blob-report/
