@@ -1,0 +1,33 @@
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/.tmp/
+
+# Python / Backend
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Environment / Local
+.env
+.env.local
+.env.*.local
+
+# Playwright / E2E
+e2e/test-results/
+e2e/playwright-report/
+e2e/blob-report/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
